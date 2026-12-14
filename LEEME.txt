@@ -1,0 +1,10 @@
+BAJOS CAPOS - CERDEÑA
+
+Web estática lista para subir a Hostinger.
+- index.html está en la raíz.
+- assets/ contiene las 14 fotografías y los 2 vídeos del archivo original.
+- La galería permite ampliar las fotos y navegar entre ellas.
+- Los vídeos se reproducen desde la propia web.
+- El acceso a MMM de Naza abre el enlace de YouTube.
+
+Para publicar: subir el contenido de este ZIP a public_html (o al directorio raíz del dominio) desde el Administrador de archivos de Hostinger.
